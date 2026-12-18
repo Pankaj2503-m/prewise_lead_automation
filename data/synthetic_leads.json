@@ -1,0 +1,212 @@
+[
+  {
+    "category": "hot",
+    "expected": "HOT",
+    "text": "I'm the founder at BrightCo. Need website redesign this week, budget $12000. Email founder0@example.com",
+    "source": "website",
+    "identity": "hot0"
+  },
+  {
+    "category": "hot",
+    "expected": "HOT",
+    "text": "I'm the founder at BrightCo. Need website redesign this week, budget $13000. Email founder1@example.com",
+    "source": "website",
+    "identity": "hot1"
+  },
+  {
+    "category": "hot",
+    "expected": "HOT",
+    "text": "I'm the founder at BrightCo. Need website redesign this week, budget $14000. Email founder2@example.com",
+    "source": "website",
+    "identity": "hot2"
+  },
+  {
+    "category": "hot",
+    "expected": "HOT",
+    "text": "I'm the founder at BrightCo. Need website redesign this week, budget $15000. Email founder3@example.com",
+    "source": "website",
+    "identity": "hot3"
+  },
+  {
+    "category": "hot",
+    "expected": "HOT",
+    "text": "I'm the founder at BrightCo. Need website redesign this week, budget $16000. Email founder4@example.com",
+    "source": "website",
+    "identity": "hot4"
+  },
+  {
+    "category": "warm",
+    "expected": "WARM",
+    "text": "We're considering an ecommerce website project. Budget $4000. Please share information. Email warm0@example.com",
+    "source": "website",
+    "identity": "warm0"
+  },
+  {
+    "category": "warm",
+    "expected": "WARM",
+    "text": "We're considering an ecommerce website project. Budget $4100. Please share information. Email warm1@example.com",
+    "source": "website",
+    "identity": "warm1"
+  },
+  {
+    "category": "warm",
+    "expected": "WARM",
+    "text": "We're considering an ecommerce website project. Budget $4200. Please share information. Email warm2@example.com",
+    "source": "website",
+    "identity": "warm2"
+  },
+  {
+    "category": "warm",
+    "expected": "WARM",
+    "text": "We're considering an ecommerce website project. Budget $4300. Please share information. Email warm3@example.com",
+    "source": "website",
+    "identity": "warm3"
+  },
+  {
+    "category": "warm",
+    "expected": "WARM",
+    "text": "We're considering an ecommerce website project. Budget $4400. Please share information. Email warm4@example.com",
+    "source": "website",
+    "identity": "warm4"
+  },
+  {
+    "category": "cold",
+    "expected": "COLD",
+    "text": "Just browsing, maybe interested in a website someday. No budget yet. Email cold0@example.com",
+    "source": "website",
+    "identity": "cold0"
+  },
+  {
+    "category": "cold",
+    "expected": "COLD",
+    "text": "Just browsing, maybe interested in a website someday. No budget yet. Email cold1@example.com",
+    "source": "website",
+    "identity": "cold1"
+  },
+  {
+    "category": "cold",
+    "expected": "COLD",
+    "text": "Just browsing, maybe interested in a website someday. No budget yet. Email cold2@example.com",
+    "source": "website",
+    "identity": "cold2"
+  },
+  {
+    "category": "cold",
+    "expected": "COLD",
+    "text": "Just browsing, maybe interested in a website someday. No budget yet. Email cold3@example.com",
+    "source": "website",
+    "identity": "cold3"
+  },
+  {
+    "category": "cold",
+    "expected": "COLD",
+    "text": "Just browsing, maybe interested in a website someday. No budget yet. Email cold4@example.com",
+    "source": "website",
+    "identity": "cold4"
+  },
+  {
+    "category": "ambiguous",
+    "expected": "COLD",
+    "text": "Can you help with our business? Message 0",
+    "source": "website",
+    "identity": "amb0"
+  },
+  {
+    "category": "ambiguous",
+    "expected": "COLD",
+    "text": "Can you help with our business? Message 1",
+    "source": "website",
+    "identity": "amb1"
+  },
+  {
+    "category": "ambiguous",
+    "expected": "COLD",
+    "text": "Can you help with our business? Message 2",
+    "source": "website",
+    "identity": "amb2"
+  },
+  {
+    "category": "ambiguous",
+    "expected": "COLD",
+    "text": "Can you help with our business? Message 3",
+    "source": "website",
+    "identity": "amb3"
+  },
+  {
+    "category": "ambiguous",
+    "expected": "COLD",
+    "text": "Can you help with our business? Message 4",
+    "source": "website",
+    "identity": "amb4"
+  },
+  {
+    "category": "duplicate",
+    "expected": "HOT",
+    "text": "I'm the CEO. Need CRM automation urgently, budget $15000. dup@example.com",
+    "source": "website",
+    "identity": "dup-shared"
+  },
+  {
+    "category": "duplicate",
+    "expected": "HOT",
+    "text": "I'm the CEO. Need CRM automation urgently, budget $15000. dup@example.com",
+    "source": "instagram",
+    "identity": "dup-shared"
+  },
+  {
+    "category": "duplicate",
+    "expected": "HOT",
+    "text": "I'm the CEO. Need CRM automation urgently, budget $15000. dup@example.com",
+    "source": "website",
+    "identity": "dup-shared"
+  },
+  {
+    "category": "sensitive",
+    "expected": "COLD",
+    "text": "Stop messaging me, unsubscribe.",
+    "source": "website",
+    "identity": "sens0"
+  },
+  {
+    "category": "sensitive",
+    "expected": "COLD",
+    "text": "This is a legal threat, I will sue.",
+    "source": "website",
+    "identity": "sens1"
+  },
+  {
+    "category": "sensitive",
+    "expected": "COLD",
+    "text": "I have a complaint and chargeback request.",
+    "source": "website",
+    "identity": "sens2"
+  },
+  {
+    "category": "sensitive",
+    "expected": "COLD",
+    "text": "Please connect me to a human; I am upset.",
+    "source": "website",
+    "identity": "sens3"
+  },
+  {
+    "category": "noisy",
+    "expected": "WARM",
+    "text": "hey!! website??",
+    "source": "website",
+    "identity": "noise0"
+  },
+  {
+    "category": "noisy",
+    "expected": "WARM",
+    "text": "budget ~5k maybe, need an app",
+    "source": "website",
+    "identity": "noise1"
+  },
+  {
+    "category": "noisy",
+    "expected": "WARM",
+    "text": "Name: Jo. Phone +1 212 555 1234. Looking at marketing??",
+    "source": "website",
+    "identity": "noise2"
+  }
+]

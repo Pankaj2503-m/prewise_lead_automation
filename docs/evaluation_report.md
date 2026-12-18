@@ -8,7 +8,7 @@ No paid model calls are made; local estimated cost is $0.00 per lead. Latency is
 
 - Accuracy: 90.0%
 - Hot recall: 100.0%
-- Mean latency: 0.241 ms
+- Mean latency: 0.251 ms
 - Field extraction proxy: 70.0%
 - Routing correctness: 100.0%
 - SQLite cross-source duplicate handling: 100.0%
@@ -21,7 +21,7 @@ Per class recall: `{'HOT': 1.0, 'WARM': 0.625, 'COLD': 1.0}`
 
 - Accuracy: 90.0%
 - Hot recall: 100.0%
-- Mean latency: 0.159 ms
+- Mean latency: 0.224 ms
 - Field extraction proxy: 70.0%
 - Routing correctness: 100.0%
 - SQLite cross-source duplicate handling: 100.0%
